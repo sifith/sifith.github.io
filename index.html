@@ -13,7 +13,9 @@
   <meta name="description" content="Geduldige Technik-Hilfe für Senioren zu Hause in Böblingen &amp; Sindelfingen seit 2012. Handy, PC, WLAN, Drucker &amp; TV einfach erklärt. 5 € Anfahrt.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sentechilfe.de/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316425b'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='system-ui,sans-serif' font-size='24' font-weight='800' fill='%23fff'%3ESTH%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+  <link rel="apple-touch-icon" href="favicon-192.png">
 
   <!-- Open Graph (für WhatsApp, Facebook & Teilen mit Angehörigen) -->
   <meta property="og:type" content="website">
@@ -67,10 +69,12 @@
     .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 1.25rem; }
 
     .site-header { background: #fff; border-bottom: 3px solid var(--color-accent); position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-sm); }
-    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; padding: 0.85rem 0; }
-    .brand { text-decoration: none; color: var(--color-primary); display: flex; flex-direction: column; line-height: 1.2; }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.15rem; padding: 0.65rem 0; }
+    .brand { text-decoration: none; color: var(--color-primary); display: flex; flex-direction: row; align-items: center; gap: 0.65rem; line-height: 1.25; }
+    .brand picture { display: block; flex-shrink: 0; }
+    .brand-logo { width: 115px; height: auto; display: block; }
     .brand-name { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; }
-    .brand-sub { font-size: 0.82rem; color: var(--color-text-muted); font-weight: 500; }
+    .brand-sub { font-size: 0.82rem; color: var(--color-text-muted); font-weight: 500; max-width: 12.25rem; }
     .main-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1rem; }
     .main-nav a { text-decoration: none; font-weight: 600; font-size: 0.95rem; color: var(--color-text); padding: 0.35rem 0.25rem; }
     .main-nav a:hover { color: var(--color-accent); text-decoration: underline; }
@@ -192,6 +196,12 @@
         "alternateName": "SENTECHILFE",
         "description": "Persönliche und geduldige Technik-Hilfe für Senioren zu Hause in Böblingen, Sindelfingen und Umgebung. Unterstützung bei Smartphone, Tablet, PC, Laptop, Drucker, Internet, WLAN, Fernseher sowie persönliche Schulungen seit 2012.",
         "url": "https://sentechilfe.de/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sentechilfe.de/images/sthlogo.png",
+          "width": 942,
+          "height": 650
+        },
         "telephone": "+49-176-85638243",
         "email": "bb@sentechilfe.de",
         "foundingDate": "2012",
@@ -320,7 +330,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-name">SEN TEC HILFE</span>
+        <picture>
+          <source srcset="images/sthlogo.webp" type="image/webp">
+          <img src="images/sthlogo.png" alt="SEN TEC HILFE Logo" class="brand-logo" width="115" height="79" decoding="async">
+        </picture>
         <span class="brand-sub">Senioren Technik Hilfe · Böblingen &amp; Sindelfingen</span>
       </a>
       <nav class="main-nav" aria-label="Hauptnavigation">

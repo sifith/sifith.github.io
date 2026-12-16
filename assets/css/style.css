@@ -105,16 +105,29 @@ a:hover {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem 1.5rem;
-  padding: 0.85rem 0;
+  gap: 0.75rem 1.15rem;
+  padding: 0.65rem 0;
 }
 
 .brand {
   text-decoration: none;
   color: var(--color-primary);
   display: flex;
-  flex-direction: column;
-  line-height: 1.2;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.65rem;
+  line-height: 1.25;
+}
+
+.brand picture {
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 115px;
+  height: auto;
+  display: block;
 }
 
 .brand-name {
@@ -127,6 +140,7 @@ a:hover {
   font-size: 0.82rem;
   color: var(--color-text-muted);
   font-weight: 500;
+  max-width: 12.25rem;
 }
 
 .main-nav ul {
