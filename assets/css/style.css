@@ -787,14 +787,14 @@ p {
     left: 0;
     right: 0;
     background: var(--color-accent);
-    color: #ffffff;
+    color: #c2410c;
     z-index: 200;
     box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
   }
 
   .mobile-call-bar a {
     flex: 1;
-    color: #ffffff;
+    color: #c2410c;
     text-decoration: none;
     font-weight: 800;
     font-size: 1.05rem;
